@@ -1,0 +1,2 @@
+# Launch Genetic Algorithm with Polygons
+The app requires no installation. You can download the source of the newest release and navigate to `PolygonLauncher\bin\Release` and launch _PolygonLauncher.exe_
