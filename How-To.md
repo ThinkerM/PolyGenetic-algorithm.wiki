@@ -6,7 +6,7 @@ The app requires no installation. You can download the source of the newest rele
 
 ## Implement your own domain for a genetic algorithm
 
-  - [ ] Reference the "*Genetic_Algorithm*" library (we are primarily interested in ```Genetic_Algorithm.GA.Generics```)
+Reference the "*Genetic_Algorithm*" library (we are primarily interested in ```Genetic_Algorithm.GA.Generics```)
 ### Provide implementations for:
   - [ ] **IGene(s)**
   - [ ] **IIndividual(s)** using your implemented IGene
