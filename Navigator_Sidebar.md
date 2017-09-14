@@ -1,11 +1,11 @@
 * [Home](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki)
 ***
-**How To's**
+## **How To's**
 * [Launch PolyGa app](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/How-To#launch-genetic-algorithm-with-polygons)
 * [Implement new domains](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/How-To#implement-your-own-domain-for-a-genetic-algorithm)
 ***
-**User Guide**
-
+## **User Guide**  
+**[Application Modules](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Application-Modules)**
 ***
-**Programmer's Guide**
+## **Programmer's Guide**
 
