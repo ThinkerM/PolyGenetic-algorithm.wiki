@@ -1,4 +1,3 @@
-* [Home](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki)
 ***
 ## **How To's**
 * [Launch PolyGa app](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/How-To#launch-genetic-algorithm-with-polygons)
