@@ -5,7 +5,7 @@ Currently, the following types are implemented:
 * [Steady State Selection](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Available-Selection-Types#steady-state-selection)
 
 # Fitness Proportionate Selection
-Also known as "Roulette selection" (if you are in the more casino-minded bunch), this selection type gives each individual a chance to get selected for breeding into the next generation proportionately to the individual's fitness.
+Also known as "Roulette selection" (for those who are more casino-minded), this selection type gives each individual a chance to get selected for breeding into the next generation proportionately to the individual's fitness.
 
 Every individual's probability for being selected is the fraction of its fitness and the sum of all fitnesses in the whole population.
 
