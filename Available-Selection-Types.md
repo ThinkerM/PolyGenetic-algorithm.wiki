@@ -1,8 +1,8 @@
 Selection types determine the way individuals are chosen to breed/continue into the next generation.
 
 Currently, the following types are implemented:
-* [Fitness Proportionate Selection](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Fitness-Proportionate-Selection)
-* [Steady State Selection](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Steady-State-Selection)
+* [Fitness Proportionate Selection](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Available-Selection-Types#fitness-proportionate-selection)
+* [Steady State Selection](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Available-Selection-Types#steady-state-selection)
 
 # Fitness Proportionate Selection
 Also known as "Roulette selection" (if you are in the more casino-minded bunch), this selection type gives each individual a chance to get selected for breeding into the next generation proportionately to the individual's fitness.
