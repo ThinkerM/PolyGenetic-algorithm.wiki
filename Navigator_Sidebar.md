@@ -6,7 +6,10 @@
 ### [Application Modules](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Application-Modules)
 * [GA Viewer](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/GA-Viewer)  
 * [Population Manager](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Population-Manager)
-* [Shape Creator](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Shape-Creator)
+* [Shape Creator](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Shape-Creator)  
+### [Selection Types](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Available-Selection-Types)
+* [Fitness Proportionate](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Fitness-Proportionate-Selection)
+* [Steady State](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Steady-State-Selection)
 ***
 ## **Programmer's Documentation**
 
