@@ -8,5 +8,5 @@
 * [Population Manager](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Population-Manager)
 * [Shape Creator](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Shape-Creator)
 ***
-## **Programmer's Guide**
+## **Programmer's Documentation**
 
