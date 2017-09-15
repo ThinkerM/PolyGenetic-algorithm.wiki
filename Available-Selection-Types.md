@@ -10,7 +10,7 @@ Also known as "Roulette selection" (if you are in the more casino-minded bunch),
 Every individual's probability for being selected is the fraction of its fitness and the sum of all fitnesses in the whole population.
 
 ![Roulette selection graphic](http://www.edc.ncl.ac.uk/assets/hilite_graphics/rhjan07g02.png)  
-Stolen from: http://www.edc.ncl.ac.uk/
+_Stolen from: http://www.edc.ncl.ac.uk/_
 
 # Steady State Selection
 This selection type makes a larger part of every generation survive into the next generation.
