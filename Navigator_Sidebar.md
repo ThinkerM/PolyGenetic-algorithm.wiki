@@ -8,8 +8,8 @@
 * [Population Manager](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Population-Manager)
 * [Shape Creator](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Shape-Creator)  
 ### [Selection Types](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Available-Selection-Types)
-* [Fitness Proportionate](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Fitness-Proportionate-Selection)
-* [Steady State](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Steady-State-Selection)
+* [Fitness Proportionate](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Available-Selection-Types#fitness-proportionate-selection)
+* [Steady State](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Available-Selection-Types#steady-state-selection)
 ***
 ## **Programmer's Documentation**
 
