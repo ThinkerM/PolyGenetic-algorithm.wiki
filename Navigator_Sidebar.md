@@ -1,19 +1,19 @@
-## **How To's**
+# **How To's**
 * [Launch PolyGa app](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/How-To#launch-genetic-algorithm-with-polygons)
 * [Implement new domains](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/How-To#implement-your-own-domain-for-a-genetic-algorithm)
 ***
-## **User Guide**  
-### [Application Modules](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Application-Modules)
+# **User Guide**  
+## [Application Modules](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Application-Modules)
 * [GA Viewer](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/GA-Viewer)  
 * [Population Manager](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Population-Manager)
 * [Shape Creator](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Shape-Creator)  
-### [Selection Types](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Available-Selection-Types)
+## [Selection Types](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Available-Selection-Types)
 * [Fitness Proportionate](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Available-Selection-Types#fitness-proportionate-selection)
 * [Steady State](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Available-Selection-Types#steady-state-selection)
 ***
-## **Programmer's Documentation**
-### Genetic Algorithm
-### Polygons
+# **Programmer's Documentation**
+## Genetic Algorithm
+## Polygons
 #### [Polygons Foundation](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Polygons)
 #### [GA Implemented Polygons](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/GA-Polygons)
 * [Polygon Individual](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/GA-Polygons#polygonindividual)
