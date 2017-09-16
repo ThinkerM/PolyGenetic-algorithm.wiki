@@ -14,4 +14,9 @@
 ## **Programmer's Documentation**
 ### Genetic Algorithm
 ### Polygons
+#### [GA Polygons](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/GA-Polygons)
+* [Polygon Individual](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/GA-Polygons#polygonindividual)
+* [Polygon Genes](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/GA-Polygons#polygon-genes)
+* [Polygon Adapter](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/GA-Polygons#polygonadapter)
+* [Fitness Calculators](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/GA-Polygons#fitness-calculators)
 
