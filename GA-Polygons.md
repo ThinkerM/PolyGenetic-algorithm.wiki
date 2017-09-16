@@ -9,7 +9,7 @@ If a fitness calculator encounters an already valid fitness, it doesn't have to 
 The mutation method makes a decision whether a gene should mutate (for every gene separately), lets the chosen genes mutate and then has to let every gene know that it needs to update its relative angle and distance representations, since those change whenever a single gene changes its "location" (because any change also moves the centroid of the shape).
 
 #### Polygon Genes [`IGene<Point>`]
-Being an `IGene` encoding of a `System.Drawing.Point`, these gene contain X and Y coordinates and additionally an angle of the encoded point relative to the whole individual's gene and a distance from the centre. This alternative representation is introduced as it might be more practical in some cases or could be more sensible as a crossover parameter should an adapter decide that it wants to perform crossover by making averages of individuals' genes.
+Being an `IGene` encoding of a `System.Drawing.Point`, these genes contain X and Y coordinates and additionally an angle and distance of the encoded point relative to the whole individual's centroid. This alternative representation is introduced as it might be more practical in some cases or could be more sensible as a crossover parameter should an adapter decide that it wants to perform crossover by making averages of individuals' genes.
 
 #### PolygonAdapter
 This class is a concrete implementation of the abstract `Genetic_Algorithm.GA.Generics.GeneticAlgorithmAdapter`.  
