@@ -12,4 +12,6 @@
 * [Steady State](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Available-Selection-Types#steady-state-selection)
 ***
 ## **Programmer's Documentation**
+### Genetic Algorithm
+### Polygons
 
