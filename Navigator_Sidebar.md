@@ -13,7 +13,8 @@
 ***
 ## **Programmer's Documentation**
 ### Genetic Algorithm
-### [Polygons](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Polygons)
+### Polygons
+#### [Polygons Foundation](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Polygons)
 #### [GA Implemented Polygons](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/GA-Polygons)
 * [Polygon Individual](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/GA-Polygons#polygonindividual)
 * [Polygon Genes](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/GA-Polygons#polygon-genes)
