@@ -2,14 +2,13 @@ _Relevant namespaces: `Genetic_Algorithm.GA.Generics`, `Polygons.GA`, `Polygons.
 
 This is an overview of the classes implemented based on GA's generic templates to introduce polygons into the genetic algorithm.
 
-#### PolygonIndividual
-Implementation of the generic `IIndividual`.  
+#### PolygonIndividual [`IIndividual<IPolygonGene>`]  
 Notable principles of this class are its fitness and mutation system.
 The individual's fitness has an indicator of being invalid. This indicator is assigned on initialisation (individual doesn't know its fitness) and after any mutation.  
 If a fitness calculator encounters an already valid fitness, it doesn't have to run any new calculations and simple retrieves the present value. Otherwise, the fitness for the individual is calculated and assigned.  
 The mutation method makes a decision whether a gene should mutate (for every gene separately), lets the chosen genes mutate and then has to let every gene know that it needs to update its relative angle and distance representations, since those change whenever a single gene changes its "location" (because any change also moves the centroid of the shape).
 
-#### Polygon Genes
+#### Polygon Genes [`IGene<Point>`]
 Polygon genes are implementations of `IGene` which encode `System.Drawing.Point`.  
 Their encoding thus contains X and Y coordinates and additionally an angle of the encoded point relative to the whole individual's gene and a distance from the centre. This alternative representation is introduced as it might be more practical in some cases or could be more sensible as a crossover parameter should an adapter decide that it wants to perform crossover by making averages of individuals' genes.
 
