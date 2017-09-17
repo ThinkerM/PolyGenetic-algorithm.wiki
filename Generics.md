@@ -7,19 +7,19 @@ Genes are an essential part of any genetic algorithm. The only thing a gene must
 ## `IIndividual<TGene>`
 All genes of the individual must be of the type you specify to ensure internal compatibility. Individuals mainly provide access to their genome (for fitness calculators), to their fitness score (assigned by fitness calculators, used by GA and GA Adapters), and can "mutate" (meaning iterating over every gene and deciding if it should mutate based on the current mutation probability, then telling the gene to mutate if necessary).
 
-## `Population<TIndividual, TGene>`
+## `Population<TIndividual,TGene>`
 Populations are collections (`IList`s) of individuals with a specified gene type. On top of a generic List, a population is capable of initialising itself with random individuals, finding the fittest individual inside itself, and can have a strictly set `DesiredSize` which indicates exactly how many individuals the population should hold (for purposes of GA, where we want to have generations of constant size).  
-There is also a derived **`NumberedPopulation<TIndividual, TGene>`**`, which additionally holds an integer intended to indicate the generation number of the specific population. This is used for GA events (described later).
+There is also a derived **`NumberedPopulation<TIndividual,TGene>`**`, which additionally holds an integer intended to indicate the generation number of the specific population. This is used for GA events (described later).
 
-## `IFitnessCalculator<TIndividual, TGene>`
+## `IFitnessCalculator<TIndividual,TGene>`
 In a fitness calculator, you have to decide and implement how you evaluate the fitness of an `IIndividual` with specific `IGene`s. It's the only required function, but should be given a lot of consideration, as many things about the GA stand and fall on how the fitness function behaves.  
 It is advisable to calculate (or convert the results) fitness in positive values, better fitness having higher ones, as it makes errors in selection, etc. less likely.
 
-## `GeneticAlgorithmAdapter<TIndividual, TGene>`
+## `GeneticAlgorithmAdapter<TIndividual,TGene>`
 Adapter takes care of the logic of selecting, breeding, and populating further generations for the GA.  
 Most methods are independent of the concrete implementation of your domain, so an abstract class is already implemented, the only method left to implement based on your specific domain is the `CrossOver`, where you define how an offspring should be created from the genomes of two parents.
 
-## `GeneticAlgorithm<TIndividual, TGene>`
+## `GeneticAlgorithm<TIndividual,TGene>`
 The GA basically only manages the current and next generations, keeps asking the Adapter for new individuals to populate with, and raises events at certain points (after being initialised, i.e. at the end of its constructor, and after every generation being finished).  
 You can control how many generations should be run before pausing the GA by supplying the desired number to the `Run(int n)` method.
 
