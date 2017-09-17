@@ -11,7 +11,7 @@
 * [Fitness Proportionate](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Available-Selection-Types#fitness-proportionate-selection)
 * [Steady State](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Available-Selection-Types#steady-state-selection)
 ***
-# **Programmer's Documentation**
+# **Code Overview**
 ## Genetic Algorithm
 #### [Generics](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Generics)
 * [Gene](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Generics#igene)
