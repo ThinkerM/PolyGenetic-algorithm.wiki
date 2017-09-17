@@ -13,6 +13,15 @@
 ***
 # **Programmer's Documentation**
 ## Genetic Algorithm
+#### [Generics](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Generics)
+* [Gene](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Generics#igene)
+* [Individual](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Generics#iindividualtgene)
+* [Population](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Generics#populationtindividualtgene)
+* [Fitness Calculator](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Generics#ifitnesscalculatortindividualtgene)
+* [GA Adapter](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Generics#geneticalgorithmadaptertindividualtgene)
+* [Genetic Algorithm](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Generics#geneticalgorithmtindividualtgene)
+* [GA Events](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Generics#events-raised-by-ga)
+
 ## Polygons
 #### [Polygons Foundation](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/Polygons)
 #### [GA Implemented Polygons](https://github.com/ThinkerM/PolyGenetic-algorithm/wiki/GA-Polygons)
