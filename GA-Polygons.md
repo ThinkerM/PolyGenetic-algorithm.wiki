@@ -5,7 +5,7 @@ This is an overview of the classes implemented based on GA's generic templates t
 #### PolygonIndividual [`IIndividual<IPolygonGene>`]  
 Notable principles of this class are its fitness and mutation system.
 The individual's fitness has an indicator of being invalid. This indicator is assigned on initialisation (individual doesn't know its fitness) and after any mutation.  
-If a fitness calculator encounters an already valid fitness, it doesn't have to run any new calculations and simple retrieves the present value. Otherwise, the fitness for the individual is calculated and assigned.  
+If a fitness calculator encounters an already valid fitness, it doesn't have to run any new calculations and simply retrieves the present value. Otherwise, the fitness for the individual is calculated and assigned.  
 The mutation method makes a decision whether a gene should mutate (for every gene separately), lets the chosen genes mutate and then has to let every gene know that it needs to update its relative angle and distance representations, since those change whenever a single gene changes its "location" (because any change also moves the centroid of the shape).
 
 #### Polygon Genes [`IGene<Point>`]
