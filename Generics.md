@@ -9,7 +9,7 @@ All genes of the individual must be of the type you specify to ensure internal c
 
 ## `Population<TIndividual,TGene>`
 Populations are collections (`IList`s) of individuals with a specified gene type. On top of a generic List, a population is capable of initialising itself with random individuals, finding the fittest individual inside itself, and can have a strictly set `DesiredSize` which indicates exactly how many individuals the population should hold (for purposes of GA, where we want to have generations of constant size).  
-There is also a derived **`NumberedPopulation<TIndividual,TGene>`**`, which additionally holds an integer intended to indicate the generation number of the specific population. This is used for GA events (described later).
+There is also a derived **`NumberedPopulation<TIndividual,TGene>`**`, which additionally holds an integer intended to indicate the generation number of the specific population. This is used for [GA Events](https://github.com/ThinkerM/PolyGenetic-algorithm) (described later).
 
 ## `IFitnessCalculator<TIndividual,TGene>`
 In a fitness calculator, you have to decide and implement how you evaluate the fitness of an `IIndividual` with specific `IGene`s. It's the only required function, but should be given a lot of consideration, as many things about the GA stand and fall on how the fitness function behaves.  
