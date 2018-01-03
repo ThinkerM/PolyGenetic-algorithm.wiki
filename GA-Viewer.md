@@ -1,6 +1,6 @@
 This module is your main point of interaction with the core functionality of the program. 
 Its main purpose is to give you visual feedback on the evolutionary process of the generated shapes.
-The windows consists of several significant components:
+The window consists of several significant components:
 ### The pictures container
 This window is view-only, it is used for displaying the current population (newest GA generation/any selected generation from the saved pool/imported individuals). You may manipulate some of the properties of the pictures through the _Images_ toolbar (read further). You may also resize the picture container by dragging the area which separates it with the _Messagebox_.
 ### Messagebox
