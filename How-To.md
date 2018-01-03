@@ -9,10 +9,10 @@
 
 Reference the "*Genetic_Algorithm*" library (we are primarily interested in ```Genetic_Algorithm.GA.Generics```)
 ### Provide implementations for:
-  - [ ] **IGene(s)**
-  - [ ] **IIndividual(s)** using your implemented IGene
-  - [ ] **GeneticAlgortihm Adapter** (supply a **Crossover** method between your IIndividuals, all other methods are already implemented)
-  - [ ] **Fitness Calculator(s)** evaluating your IIndividual's fitness
+  - [ ] **Gene(s)** representing units of information for your domain
+  - [ ] **Individual(s)** using your implemented Gene
+  - [ ] **GeneticAlgortihm Adapter** (supply a **Crossover** method between your _Individuals_, all other methods are already implemented)
+  - [ ] **Fitness Calculator(s)** evaluating your _Individuals_' fitness
   - [ ] *(Optional: some sort of **feedback** on the progress of your domain's GAs)*
 
 ### Launch Genetic Algorithm:
